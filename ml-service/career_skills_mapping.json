@@ -1,0 +1,471 @@
+{
+    "careers": {
+        "Full Stack Developer": {
+            "required_skills": [
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "PostgreSQL",
+                "HTML",
+                "CSS",
+                "REST API",
+                "Git",
+                "Docker",
+                "AWS",
+                "CI/CD"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Growing",
+            "description": "Develops both frontend and backend of web applications"
+        },
+        "Data Scientist": {
+            "required_skills": [
+                "Python",
+                "Machine Learning",
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "Pandas",
+                "NumPy",
+                "SQL",
+                "Statistics",
+                "Data Visualization",
+                "Scikit-learn",
+                "Jupyter"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Analyzes complex data to drive business decisions"
+        },
+        "DevOps Engineer": {
+            "required_skills": [
+                "Docker",
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "CI/CD",
+                "Jenkins",
+                "Terraform",
+                "Ansible",
+                "Linux",
+                "Bash",
+                "Python",
+                "Monitoring",
+                "Git"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Automates and optimizes software deployment and infrastructure"
+        },
+        "Frontend Developer": {
+            "required_skills": [
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "Vue",
+                "Angular",
+                "HTML",
+                "CSS",
+                "Sass",
+                "Webpack",
+                "Responsive Design",
+                "Git",
+                "REST API",
+                "GraphQL"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Creates user interfaces and client-side applications"
+        },
+        "Backend Developer": {
+            "required_skills": [
+                "Node.js",
+                "Python",
+                "Java",
+                "Go",
+                "PostgreSQL",
+                "MongoDB",
+                "REST API",
+                "GraphQL",
+                "Microservices",
+                "Docker",
+                "Redis",
+                "Message Queues",
+                "Git",
+                "SQL"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Builds server-side logic and database systems"
+        },
+        "Mobile Developer": {
+            "required_skills": [
+                "React Native",
+                "Flutter",
+                "Swift",
+                "Kotlin",
+                "iOS",
+                "Android",
+                "Mobile UI/UX",
+                "REST API",
+                "Git",
+                "Firebase",
+                "App Store",
+                "Play Store"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Develops applications for mobile platforms"
+        },
+        "Machine Learning Engineer": {
+            "required_skills": [
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "Machine Learning",
+                "Deep Learning",
+                "MLOps",
+                "Docker",
+                "Kubernetes",
+                "AWS",
+                "Model Deployment",
+                "Scikit-learn",
+                "Git"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Designs and deploys ML models in production"
+        },
+        "Cloud Architect": {
+            "required_skills": [
+                "AWS",
+                "Azure",
+                "GCP",
+                "Cloud Security",
+                "Networking",
+                "Terraform",
+                "Kubernetes",
+                "Microservices",
+                "Serverless",
+                "Cost Optimization",
+                "CI/CD",
+                "Docker"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Designs scalable cloud infrastructure solutions"
+        },
+        "Cybersecurity Analyst": {
+            "required_skills": [
+                "Network Security",
+                "Penetration Testing",
+                "SIEM",
+                "Firewall",
+                "Encryption",
+                "Incident Response",
+                "Compliance",
+                "Linux",
+                "Python",
+                "Threat Analysis"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Protects systems and data from security threats"
+        },
+        "UI/UX Designer": {
+            "required_skills": [
+                "Figma",
+                "Adobe XD",
+                "Sketch",
+                "User Research",
+                "Wireframing",
+                "Prototyping",
+                "Design Systems",
+                "HTML",
+                "CSS",
+                "Usability Testing",
+                "Interaction Design"
+            ],
+            "ai_risk": "High",
+            "market_trend": "Stable",
+            "description": "Designs user experiences and interfaces"
+        },
+        "Product Manager": {
+            "required_skills": [
+                "Product Strategy",
+                "Roadmapping",
+                "Agile",
+                "Scrum",
+                "User Stories",
+                "Analytics",
+                "Market Research",
+                "Stakeholder Management",
+                "SQL",
+                "Data Analysis",
+                "Communication"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Defines product vision and strategy"
+        },
+        "QA Engineer": {
+            "required_skills": [
+                "Test Automation",
+                "Selenium",
+                "Jest",
+                "Cypress",
+                "API Testing",
+                "Performance Testing",
+                "Bug Tracking",
+                "CI/CD",
+                "Git",
+                "SQL",
+                "Python",
+                "JavaScript"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Ensures software quality through testing"
+        },
+        "Data Engineer": {
+            "required_skills": [
+                "Python",
+                "SQL",
+                "Apache Spark",
+                "Airflow",
+                "ETL",
+                "Data Warehousing",
+                "Kafka",
+                "AWS",
+                "Snowflake",
+                "BigQuery",
+                "Docker",
+                "Data Modeling"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Builds and maintains data pipelines and infrastructure"
+        },
+        "Blockchain Developer": {
+            "required_skills": [
+                "Solidity",
+                "Ethereum",
+                "Smart Contracts",
+                "Web3",
+                "Cryptography",
+                "JavaScript",
+                "Node.js",
+                "Truffle",
+                "Hardhat",
+                "DeFi",
+                "NFT",
+                "Git"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Develops decentralized applications and smart contracts"
+        },
+        "Game Developer": {
+            "required_skills": [
+                "Unity",
+                "Unreal Engine",
+                "C#",
+                "C++",
+                "3D Graphics",
+                "Game Physics",
+                "Animation",
+                "Shader Programming",
+                "Git",
+                "Mobile Gaming",
+                "VR/AR"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Creates interactive gaming experiences"
+        },
+        "Systems Administrator": {
+            "required_skills": [
+                "Linux",
+                "Windows Server",
+                "Networking",
+                "Active Directory",
+                "Bash",
+                "PowerShell",
+                "Virtualization",
+                "Backup Solutions",
+                "Monitoring",
+                "Security",
+                "Troubleshooting"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Manages and maintains IT infrastructure"
+        },
+        "AI Research Scientist": {
+            "required_skills": [
+                "Deep Learning",
+                "Machine Learning",
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "Research",
+                "Mathematics",
+                "Statistics",
+                "NLP",
+                "Computer Vision",
+                "Publications",
+                "PhD"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Conducts research in artificial intelligence"
+        },
+        "Site Reliability Engineer": {
+            "required_skills": [
+                "Kubernetes",
+                "Docker",
+                "Monitoring",
+                "Incident Management",
+                "Python",
+                "Go",
+                "Linux",
+                "CI/CD",
+                "Cloud Platforms",
+                "Automation",
+                "Performance Tuning"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Ensures reliability and performance of production systems"
+        },
+        "Business Analyst": {
+            "required_skills": [
+                "Requirements Analysis",
+                "SQL",
+                "Excel",
+                "Data Visualization",
+                "Tableau",
+                "Power BI",
+                "Process Modeling",
+                "Agile",
+                "Stakeholder Management",
+                "Documentation"
+            ],
+            "ai_risk": "Medium",
+            "market_trend": "Stable",
+            "description": "Analyzes business processes and requirements"
+        },
+        "Solutions Architect": {
+            "required_skills": [
+                "System Design",
+                "Cloud Architecture",
+                "Microservices",
+                "AWS",
+                "Azure",
+                "API Design",
+                "Security",
+                "Scalability",
+                "Documentation",
+                "Technical Leadership"
+            ],
+            "ai_risk": "Low",
+            "market_trend": "Growing",
+            "description": "Designs comprehensive technical solutions"
+        }
+    },
+    "skill_categories": {
+        "programming_languages": [
+            "JavaScript",
+            "TypeScript",
+            "Python",
+            "Java",
+            "C++",
+            "C#",
+            "Go",
+            "Rust",
+            "PHP",
+            "Ruby",
+            "Swift",
+            "Kotlin",
+            "Solidity"
+        ],
+        "frontend": [
+            "React",
+            "Vue",
+            "Angular",
+            "HTML",
+            "CSS",
+            "Sass",
+            "Tailwind",
+            "Next.js",
+            "Webpack",
+            "Responsive Design"
+        ],
+        "backend": [
+            "Node.js",
+            "Express",
+            "Django",
+            "Flask",
+            "Spring Boot",
+            "REST API",
+            "GraphQL",
+            "Microservices"
+        ],
+        "databases": [
+            "PostgreSQL",
+            "MongoDB",
+            "MySQL",
+            "Redis",
+            "Cassandra",
+            "DynamoDB",
+            "Snowflake",
+            "BigQuery"
+        ],
+        "cloud": [
+            "AWS",
+            "Azure",
+            "GCP",
+            "Serverless",
+            "Lambda",
+            "Cloud Functions"
+        ],
+        "devops": [
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Jenkins",
+            "GitLab CI",
+            "Terraform",
+            "Ansible"
+        ],
+        "ml_ai": [
+            "Machine Learning",
+            "Deep Learning",
+            "TensorFlow",
+            "PyTorch",
+            "Scikit-learn",
+            "NLP",
+            "Computer Vision"
+        ],
+        "mobile": [
+            "React Native",
+            "Flutter",
+            "iOS",
+            "Android",
+            "Mobile UI/UX"
+        ],
+        "tools": [
+            "Git",
+            "Jira",
+            "Figma",
+            "VS Code",
+            "Postman",
+            "Linux",
+            "Bash"
+        ]
+    }
+}

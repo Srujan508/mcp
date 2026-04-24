@@ -1,0 +1,7 @@
+{
+    "name": "mycareerpilot-workspace",
+    "private": true,
+    "workspaces": [
+        "frontend"
+    ]
+}

@@ -1,0 +1,37 @@
+# Roadmap Upload Instructions
+
+Please upload your roadmap charts to this directory:
+`frontend/public/roadmaps/`
+
+### 🔑 Definitive Role List
+To ensure the system detects your PDF, name it exactly as shown below (or the lower-case hyphenated version).
+
+| Career Path | Recommended Filename |
+| :--- | :--- |
+| **Full Stack Developer** | `Full Stack Developer.pdf` |
+| **Frontend Developer** | `Frontend Developer.pdf` |
+| **Backend Developer** | `Backend Developer.pdf` |
+| **Data Scientist** | `Data Scientist.pdf` |
+| **DevOps Engineer** | `DevOps Engineer.pdf` |
+| **Mobile Developer** | `Mobile Developer.pdf` |
+| **Machine Learning Engineer** | `Machine Learning Engineer.pdf` |
+| **Cloud Architect** | `Cloud Architect.pdf` |
+| **Cybersecurity Analyst** | `Cybersecurity Analyst.pdf` |
+| **UI/UX Designer** | `UI/UX Designer.pdf` |
+| **Product Manager** | `Product Manager.pdf` |
+| **QA Engineer** | `QA Engineer.pdf` |
+| **Data Engineer** | `Data Engineer.pdf` |
+| **Blockchain Developer** | `Blockchain Developer.pdf` |
+| **Game Developer** | `Game Developer.pdf` |
+| **Systems Administrator** | `Systems Administrator.pdf` |
+| **AI Research Scientist** | `AI Research Scientist.pdf` |
+| **Site Reliability Engineer** | `Site Reliability Engineer.pdf` |
+| **Business Analyst** | `Business Analyst.pdf` |
+| **Solutions Architect** | `Solutions Architect.pdf` |
+
+### ✅ Supported Formats:
+- PDF (`.pdf`) - Preferred for high resolution.
+- PNG (`.png`) - Good for quick updates.
+
+### 💡 Pro Tip:
+The system is case-insensitive and can also read hyphenated slugs (e.g., `full-stack-developer.pdf`).
